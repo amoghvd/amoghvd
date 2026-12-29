@@ -44,4 +44,4 @@ Python · Java · JavaScript · React · SQL · Kotlin · Solidity · Qiskit · 
 - Location: Bengaluru, India
 - Focus: cybersecurity, full-stack development, quantum technologies and blockchain
 
-<img src="https://github-readme-stats.vercel.app/api?username=amoghvd&show_icons=true&hide_border=false&title_color=2f81f7&icon_color=2f81f7" alt="Amogh Venkat D's GitHub Stats" width="520" />
+<img src="https://github-stats-extended.vercel.app/api?username=amoghvd&show_icons=true&hide_border=false&title_color=2f81f7&icon_color=2f81f7" alt="Amogh Venkat D's GitHub Stats" width="520" />
